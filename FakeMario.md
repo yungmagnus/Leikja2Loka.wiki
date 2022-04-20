@@ -1,0 +1,1 @@
+Hérna koma fram upplýsingar um leikinn sem ég gerði mér í FORR3FL05EU-Hát Leikjaforritun II.
