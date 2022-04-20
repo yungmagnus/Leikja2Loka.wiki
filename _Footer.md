@@ -1,4 +1,4 @@
-# FakeMario
+# Instructions/Info
 
 ## GamePlay:
  Þetta er Basic 2d Platformer Í 3d environment.  
