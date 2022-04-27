@@ -5,4 +5,6 @@ Hérna koma fram upplýsingar um leikinn sem ég gerði mér í FORR3FL05EU-Hát
  
 Markmiðið þitt er að komast á endann á borðinu.  
 
-Á leiðinni þangað geturðu safnað stigum og lent á móti óvinum
+Á leiðinni þangað geturðu safnað stigum og lent á móti óvinum.
+
+Ástæðan afhverju ég vildi gera platformer er sú að eitt af minum uppáhalds leikjum er Super Mario Bros.
