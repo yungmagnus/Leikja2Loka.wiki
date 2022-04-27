@@ -1,5 +1,4 @@
 Hérna koma fram upplýsingar um leikinn sem ég gerði mér í FORR3FL05EU-Hát Leikjaforritun II.
-# Instructions/Info
 
 ## GamePlay:
  Þetta er Basic 2d Platformer Í 3d environment.  
