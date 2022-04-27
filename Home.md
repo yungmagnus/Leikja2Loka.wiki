@@ -9,4 +9,4 @@ Markmiðið þitt er að komast á endann á borðinu.
 
 Ástæðan afhverju ég vildi gera platformer er sú að eitt af minum uppáhalds leikjum er Super Mario Bros.
 
-[bla](https://github.com/yungmagnus/Leikja2Loka/blob/main/Wario.png "wario")
+![bla](https://github.com/yungmagnus/Leikja2Loka/blob/main/Wario.png "wario")
